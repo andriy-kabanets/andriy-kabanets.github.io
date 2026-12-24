@@ -1,0 +1,16 @@
+{
+  "manifest_version": 3,
+  "name": "Usage & Limits for Claude",
+  "short_name": "Claude Usage",
+  "version": "1.3.1",
+  "description": "See your Claude plan limits at a glance: session & weekly usage, reset times, pace forecast, alerts. Not affiliated with Anthropic.",
+  "icons": { "16": "icons/icon16.png", "32": "icons/icon32.png", "48": "icons/icon48.png", "128": "icons/icon128.png" },
+  "permissions": ["alarms", "storage", "cookies", "scripting", "notifications"],
+  "host_permissions": ["https://claude.ai/*"],
+  "background": { "service_worker": "background.js" },
+  "action": {
+    "default_popup": "popup.html",
+    "default_title": "Usage & Limits for Claude",
+    "default_icon": { "16": "icons/icon16.png", "32": "icons/icon32.png", "48": "icons/icon48.png" }
+  }
+}
